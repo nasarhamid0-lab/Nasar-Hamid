@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NASAR Furniture — Transform Your Home With Style</title>
+<meta name="description" content="Luxury furniture showroom in Pakistan. Sofas, beds, dining sets, wardrobes and more — crafted for modern homes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">
+      <span class="name">zarnab <em>Furniture</em></span>
+      <span class="tag">Lahore · Est. Craftsmanship</span>
+    </a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchOpen" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn" id="wishBtn" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        <span class="badge" id="wishCount">0</span>
+      </button>
+      <button class="icon-btn" id="cartBtn" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="search-panel" id="searchPanel">
+  <div class="container">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:24px;height:24px;color:var(--gold);flex-shrink:0;"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" id="globalSearch" placeholder="Search sofas, beds, dining sets…" autocomplete="off">
+    <button class="search-close" id="searchClose">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+</div>
+
+<div class="mobile-drawer" id="mobileDrawer">
+  <button class="drawer-close" id="drawerClose">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <a href="#home">Home</a>
+  <a href="#shop">Shop</a>
+  <a href="#categories">Categories</a>
+  <a href="#about">About</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+</div>
+<div class="overlay" id="overlay"></div>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="home">
+  <div class="hero-ring"></div>
+  <div class="container hero-grid">
+    <div class="hero-text reveal in">
+      <div class="eyebrow">Luxury Furniture · Pakistan</div>
+      <h1>Transform Your Home<br>With <em>Style</em></h1>
+      <p>Hand-finished sofas, beds and dining collections designed for Pakistani homes — where premium materials meet timeless craftsmanship.</p>
+      <div class="hero-cta">
+        <a href="#shop" class="btn btn-gold">Shop Now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#categories" class="btn btn-outline">View Collection</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12+</strong><span>Years Crafting</span></div>
+        <div><strong>8,400+</strong><span>Homes Furnished</span></div>
+        <div><strong>4.9★</strong><span>Client Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal in">
+      <div class="hero-frame">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="Luxury living room furniture set">
+      </div>
+      <div class="hero-tag">
+        <div class="dot">Rs</div>
+        <div>
+          <div class="lbl">Starting from</div>
+          <div class="val">89,999</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MARQUEE STRIP ============ -->
+<div class="strip">
+  <div class="strip-track">
+    <span>Free Delivery Across Pakistan<span>Custom Made Furniture</span><span>Premium Sheesham Wood</span><span>2 Year Warranty</span><span>Cash on Delivery Available</span></span>
+    <span>Free Delivery Across Pakistan<span>Custom Made Furniture</span><span>Premium Sheesham Wood</span><span>2 Year Warranty</span><span>Cash on Delivery Available</span></span>
+  </div>
+</div>
+
+<!-- ============ CATEGORIES ============ -->
+<section id="categories">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Browse By Room</div>
+      <h2>Shop Furniture By Category</h2>
+      <p>From statement sofas to complete bedroom sets — find pieces curated for every room of your home.</p>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card reveal" data-cat="Living Room">
+        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=500&q=80" alt="Living Room furniture">
+        <div class="cat-info"><h3>Living Room</h3><span>42 Products</span></div>
+      </div>
+      <div class="cat-card reveal" data-cat="Bedroom">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=500&q=80" alt="Bedroom furniture">
+        <div class="cat-info"><h3>Bedroom</h3><span>36 Products</span></div>
+      </div>
+      <div class="cat-card reveal" data-cat="Dining Room">
+        <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=500&q=80" alt="Dining Room furniture">
+        <div class="cat-info"><h3>Dining Room</h3><span>28 Products</span></div>
+      </div>
+      <div class="cat-card reveal" data-cat="Office">
+        <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=500&q=80" alt="Office furniture">
+        <div class="cat-info"><h3>Office</h3><span>19 Products</span></div>
+      </div>
+      <div class="cat-card reveal" data-cat="Home Decor">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=500&q=80" alt="Home Decor">
+        <div class="cat-info"><h3>Home Decor</h3><span>54 Products</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOP / PRODUCTS ============ -->
+<section id="shop" class="bg-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Our Collection</div>
+      <h2>Best Selling Furniture</h2>
+      <p>Every piece is finished by hand and inspected before it reaches your door.</p>
+    </div>
+
+    <div class="shop-toolbar reveal">
+      <div class="filter-tabs" id="filterTabs">
+        <button class="active" data-filter="All">All</button>
+        <button data-filter="Living Room">Living Room</button>
+        <button data-filter="Bedroom">Bedroom</button>
+        <button data-filter="Dining Room">Dining Room</button>
+        <button data-filter="Office">Office</button>
+      </div>
+      <div class="mini-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="shopSearch" placeholder="Search products…">
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE ============ -->
+<section id="why">
+  <div class="container">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <div class="eyebrow">Our Promise</div>
+      <h2>Why Choose NASAR</h2>
+    </div>
+  </div>
+  <div class="container" style="padding:0 40px;">
+    <div class="why-grid reveal">
+      <div class="why-item">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7 7 1-5.5 5 1.5 7-6-3.5L6 22l1.5-7L2 10l7-1z"/></svg></div>
+        <h3>Premium Quality</h3>
+        <p>Solid sheesham wood and hand-stitched upholstery, built to last generations.</p>
+      </div>
+      <div class="why-item">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Affordable Prices</h3>
+        <p>Factory-direct pricing so luxury design doesn't come with a luxury markup.</p>
+      </div>
+      <div class="why-item">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="7" width="15" height="12" rx="1"/><path d="M16 10h4l3 4v5h-7z"/><circle cx="6" cy="20" r="1.5"/><circle cx="18.5" cy="20" r="1.5"/></svg></div>
+        <h3>Fast Delivery</h3>
+        <p>Nationwide delivery with careful, white-glove handling to your doorstep.</p>
+      </div>
+      <div class="why-item">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+        <h3>Custom Furniture</h3>
+        <p>Bespoke sizing, fabric and finish — designed around your space.</p>
+      </div>
+      <div class="why-item">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.4A8.5 8.5 0 1 1 21 11.5z"/></svg></div>
+        <h3>Excellent Service</h3>
+        <p>A dedicated team on call from selection through after-sales care.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFFER ============ -->
+<section class="offer">
+  <div class="container offer-inner reveal">
+    <div class="eyebrow">Limited Time Offer</div>
+    <h2>Up to <em>30% Off</em> Selected Furniture</h2>
+    <p>Refresh your home this season — our biggest markdowns on sofas, beds and dining sets, while stocks last.</p>
+    <div class="offer-countdown">
+      <div><strong id="cd-days">05</strong><span>Days</span></div>
+      <div><strong id="cd-hours">14</strong><span>Hours</span></div>
+      <div><strong id="cd-mins">36</strong><span>Mins</span></div>
+      <div><strong id="cd-secs">20</strong><span>Secs</span></div>
+    </div>
+    <a href="#shop" class="btn btn-gold">Shop Sale</a>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="container about-wrap">
+    <div class="about-media reveal">
+      <div class="main-img"><img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=700&q=80" alt="NASAR Furniture showroom craftsmanship"></div>
+      <div class="float-img"><img src="https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=500&q=80" alt="Handcrafted coffee table detail"></div>
+    </div>
+    <div class="about-content reveal">
+      <div class="eyebrow">About NASAR Furniture</div>
+      <h2 style="font-family:var(--ff-display);font-weight:600;font-size:clamp(2rem,4vw,2.8rem);color:var(--cream);line-height:1.2;">Furniture Crafted For Modern Pakistani Homes</h2>
+      <p style="color:var(--muted);margin-top:20px;font-size:1rem;">NASAR Furniture has spent over a decade designing and building high-quality, stylish, comfortable and durable furniture. Every collection is shaped by real homes — combining traditional craftsmanship with a modern, minimal aesthetic that fits contemporary Pakistani living.</p>
+      <ul class="about-list">
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Solid wood construction with premium upholstery fabrics</li>
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>In-house designers and master craftsmen</li>
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Delivered and installed across Pakistan</li>
+      </ul>
+      <div class="hero-cta" style="margin-top:8px;">
+        <a href="#shop" class="btn btn-gold">Explore Collection</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section id="reviews" class="bg-alt">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow">Testimonials</div>
+      <h2>What Our Customers Say</h2>
+    </div>
+    <div class="review-grid">
+      <div class="review-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="stars">★★★★★</div>
+        <p>The sofa set exceeded our expectations — the stitching, the wood finish, everything feels premium. Delivery to DHA Lahore was smooth and on time.</p>
+        <div class="review-who"><div class="av">AH</div><div><div class="nm">Ayesha Hassan</div><div class="ct">Lahore</div></div></div>
+      </div>
+      <div class="review-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="stars">★★★★★</div>
+        <p>We ordered a custom dining table and it fit our space perfectly. NASAR's team was patient with every revision we asked for.</p>
+        <div class="review-who"><div class="av">BK</div><div><div class="nm">Bilal Khan</div><div class="ct">Islamabad</div></div></div>
+      </div>
+      <div class="review-card reveal">
+        <div class="quote-mark">"</div>
+        <div class="stars">★★★★☆</div>
+        <p>Beautiful bedroom set at a price that actually made sense. The wardrobe quality alone is worth the visit to their showroom.</p>
+        <div class="review-who"><div class="av">SN</div><div><div class="nm">Sana Naveed</div><div class="ct">Karachi</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Get In Touch</div>
+      <h2>Visit Our Showroom</h2>
+      <p>Have a question about a product or need a custom quote? Reach out — our team replies within a day.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <div class="info-row">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="lbl">Showroom Address</div><div class="val">12-C Main Boulevard, Gulberg III, Lahore, Pakistan</div></div>
+        </div>
+        <div class="info-row">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .6 3a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c1 .3 2 .5 3 .6a2 2 0 0 1 1.7 2z"/></svg></div>
+          <div><div class="lbl">Phone</div><div class="val">+92 300 1234567</div></div>
+        </div>
+        <div class="info-row">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div>
+          <div><div class="lbl">Email</div><div class="val">hello@nasarfurniture.pk</div></div>
+        </div>
+        <a href="https://wa.me/923001234567" target="_blank" rel="noopener" class="wa-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.2-.1.2-.3.3-.5.1-.2 0-.4 0-.5C10 8.9 9.5 7.6 9.3 7.1c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.5A10 10 0 1 0 12 2z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <div class="field"><label>Full Name</label><input type="text" required placeholder="Your name"></div>
+          <div class="field"><label>Email Address</label><input type="email" required placeholder="you@email.com"></div>
+        </div>
+        <div class="field"><label>Phone Number</label><input type="tel" placeholder="03XX XXXXXXX"></div>
+        <div class="field"><label>Message</label><textarea required placeholder="Tell us what you're looking for…"></textarea></div>
+        <button type="submit" class="btn btn-gold" style="width:100%;">Send Message</button>
+        <p class="form-msg" id="formMsg">Thank you — your message has been sent. We'll be in touch shortly.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="name" style="font-family:var(--ff-display);font-weight:700;font-size:1.5rem;color:var(--cream);">NASAR <em style="color:var(--gold);font-style:italic;">Furniture</em></span>
+        <p>Luxury furniture, handcrafted for modern Pakistani homes. Quality that lasts a lifetime.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.4A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#shop">Living Room</a></li>
+          <li><a href="#shop">Bedroom</a></li>
+          <li><a href="#shop">Dining Room</a></li>
+          <li><a href="#shop">Office</a></li>
+          <li><a href="#shop">Home Decor</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+923001234567">+92 300 1234567</a></li>
+          <li><a href="mailto:hello@nasarfurniture.pk">hello@nasarfurniture.pk</a></li>
+          <li><a href="#contact">Gulberg III, Lahore</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 NASAR Furniture. All rights reserved.</p>
+      <p class="made">Designed with <em>care</em> in Pakistan</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <h3>Your Cart</h3>
+    <button class="icon-btn" id="cartClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-total-row"><span>Subtotal</span><strong id="cartTotal">Rs. 0</strong></div>
+    <button class="btn btn-gold" id="checkoutBtn">Checkout</button>
+  </div>
+</div>
+<div class="overlay" id="cartOverlay"></div>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg>
+  <span id="toastMsg">Added to cart</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
